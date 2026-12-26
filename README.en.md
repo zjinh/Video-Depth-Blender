@@ -2,7 +2,7 @@
 
 [简体中文](README.md) · **English**
 
-Turn a local video into animated depth meshes in Blender. Edit layers by shot, then render a silent MP4 or a pixel-verified lossless MKV with Cycles. This standalone project needs no Ocean footage or scripts.
+Turn a local video into animated depth meshes in Blender. Edit layers by shot, then render a silent MP4 or a pixel-verified lossless MKV with Cycles.
 
 ![Seaside Baths in sync, from left to right, original frames, Blender clay render and lossless reconstruction](docs/comparison.gif)
 
